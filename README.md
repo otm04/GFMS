@@ -69,6 +69,66 @@ The Options Lab is a research calculator, not an executable options trading syst
 - Idempotent order processing
 - Server-controlled execution prices
 
+## Application Showcase
+
+GFMS provides an integrated trading environment combining financial market simulation, portfolio management, quantitative analytics, and gamified financial education.
+
+### 1. Portfolio Dashboard
+
+An overview of virtual capital, buying power, realized and unrealized profit and loss, portfolio performance, and recent trading activity.
+
+![Portfolio Dashboard](screenshots/dashboard.png)
+
+### 2. Market Research & Paper Trading
+
+An interactive trading interface featuring TradingView charts, asset search, market data, and simulated buy and sell orders.
+
+![Trading Interface](screenshots/trading.png)
+
+### 3. Portfolio Management
+
+Monitor portfolio holdings, open positions, asset valuations, and investment performance.
+
+![Portfolio Management](screenshots/portfolio.png)
+
+### 4. Risk & Financial Analytics
+
+Explore portfolio performance and risk metrics to support informed trading decisions.
+
+![Risk and Analytics](screenshots/analytics.png)
+
+### 5. Options Pricing Lab
+
+Explore theoretical options pricing using quantitative financial models.
+
+![Options Lab](screenshots/options.png)
+
+### 6. Historical Market Replay
+
+Practice trading strategies in a simulated environment using historical market data.
+
+![Historical Market Replay](screenshots/replay.png)
+
+### 7. Gamification & Challenges
+
+An interactive learning experience designed to encourage financial education through challenges and achievements.
+
+![Challenges](screenshots/challenges.png)
+
+### 8. Leaderboard
+
+A competitive environment where participants can compare their performance and rankings.
+
+![Leaderboard](screenshots/leaderboard.png)
+
+### 9. Automated Trading Bot
+
+A rule-based trading system that allows users to explore automated trading strategies using virtual capital.
+
+![Trading Bot](screenshots/trading-bot.png)
+
+> All trading activities and portfolio balances shown are part of a simulation. No real funds are involved.
+
 ## Technology Stack
 
 | Category | Technologies |
