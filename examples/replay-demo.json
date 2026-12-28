@@ -1,0 +1,12 @@
+{
+  "name": "Synthetic replay demonstration",
+  "source": "GFMS educational fixture. Invented prices; not historical market data.",
+  "points": [
+    {"symbol": "AAPL", "timestamp": 1704205800, "price": "100.00"},
+    {"symbol": "MSFT", "timestamp": 1704205800, "price": "200.00"},
+    {"symbol": "AAPL", "timestamp": 1704205860, "price": "90.00"},
+    {"symbol": "MSFT", "timestamp": 1704205860, "price": "202.00"},
+    {"symbol": "AAPL", "timestamp": 1704205920, "price": "110.00"},
+    {"symbol": "MSFT", "timestamp": 1704205920, "price": "198.00"}
+  ]
+}

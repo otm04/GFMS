@@ -1,0 +1,58 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Cache and testing
+.pytest_cache/
+.ruff_cache/
+pytest-cache-files-*/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Temporary files and backups
+.tmp/
+.backups/
+tmp/
+output/
+*.log
+
+# Academic working folders
+exam_sources/
+GFMS_Expanded_LaTeX/
+GFMS_Final_LaTeX/
+GFMS_LaTeX/
+GFMS_Ordered_LaTeX/
+
+# Academic documents
+/GFMS Capstone Interim Report.docx
+/GFMSFinal_15_Minute_Defense_Script.docx
+/GFMSFinal_With_90_Second_Demo.pptx
+/GFMS_Capstone_Final_Report (2) (1).pdf
+
+# Windows files
+*.lnk
+Thumbs.db
+Desktop.ini
+
+# Operating system files
+.DS_Store
+
+# Additional security precautions
+initdb-password.txt
+*.pem
+*.key
+*.p12
+*.pfx

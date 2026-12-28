@@ -1,0 +1,44 @@
+services:
+  app:
+    profiles: ["app"]
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg://gfms:localdev@db:5432/gfms
+      MARKET_PROVIDER: ${MARKET_PROVIDER:-demo}
+      FINNHUB_API_KEY: ${FINNHUB_API_KEY:-}
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  redis:
+    image: redis:7.4-alpine
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6379:6379"
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: gfms
+      POSTGRES_PASSWORD: localdev
+      POSTGRES_DB: gfms
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gfms"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  postgres_data:
